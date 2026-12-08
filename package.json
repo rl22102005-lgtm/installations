@@ -1,0 +1,14 @@
+{
+  "name": "stockdesk-pos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StockDesk POS - local network server with JSON file storage",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "html5-qrcode": "^2.3.8",
+    "qrcode-generator": "^1.4.4"
+  }
+}
